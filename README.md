@@ -1,13 +1,13 @@
 # Vibe Check
 
-[![make.fun](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b)
-[![rank](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/lluo38403-cyber/text-vibe-check/rank.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b)
-[![reward](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/lluo38403-cyber/text-vibe-check/reward.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b)
+[![Competition](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b)
+[![Rank](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/lluo38403-cyber/text-vibe-check/rank.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b)
+[![Reward](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/lluo38403-cyber/text-vibe-check/reward.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b)
 
-My entry for the [make.fun bounty](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b): the vibe my codebase gives off.
+A one-sentence vibe check: what my own codebase smells like when you walk into it unannounced, thrift-store energy and all.
 
-> My codebase gives off the vibe of a garage band rehearsing in a storage unit: loud, proud, and held together by one extension cord and a TODO from 2021.
+> My codebase smells like a thrift-store server room: half the functions wear someone else's name tags, and the comments apologize in three different tenses.
 
-152 characters, one line. `main.py` writes this line to `/output/entry.txt` (no trailing newline).
+The entry is 155 characters long, a single sentence, and it is written out by `main.py` into `entry.txt`.
 
-MIT — see [LICENSE](LICENSE).
+Licensed under the MIT License.
